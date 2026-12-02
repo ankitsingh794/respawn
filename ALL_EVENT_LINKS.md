@@ -21,10 +21,10 @@
 
 | # | Quest | QR Code, Location & PIN | Repository URL | Target Inside Repo & Expected Answer |
 | :-: | :--- | :--- | :--- | :--- |
-| **1** | **Q-D26** — The Rookie's First Commit | `QR-D26` @ Ground Floor Student Club Noticeboard (`MILES-26`) | https://github.com/ankitsingh794/rookie-commit-d26 | Very first commit message on `main` (`init: real tag is prowler`) → `prowler` |
-| **2** | **Q-C25** — The Pull Request Trap | `QR-C25` @ Library Upper Floor / Mezzanine Pillar (`MIGUEL-25`) | https://github.com/ankitsingh794/spider-society-logs | **Closed PR #1** (`"Fix Earth-42 portal"`) reviewer comment (`Rejected — use canon_42 instead`) → `canon_42` |
+| **1** | **Q-D26** — The Rookie's First Commit | `QR-D26` @ Takshila 6th floor (`MILES-26`) | https://github.com/ankitsingh794/rookie-commit-d26 | Very first commit message on `main` (`init: real tag is prowler`) → `prowler` |
+| **2** | **Q-C25** — The Pull Request Trap | `QR-C25` @ Mezzanine Pillar 4th floor (`MIGUEL-25`) | https://github.com/ankitsingh794/spider-society-logs | **Closed PR #1** (`"Fix Earth-42 portal"`) reviewer comment (`Rejected — use canon_42 instead`) → `canon_42` |
 | **3** | **Q-B23** — The Reverted Commit | `QR-B23` @ Language Lab, School Building (`DARU-23`) | https://github.com/ankitsingh794/phonewave-lab-mess | `main` commit diff before `"cleanup config"` (`config.txt` `API_KEY = "EL_PSY_74"`) → `el_psy_74` |
-| **4** | **Q-A17** — The Phantom Branch & Hidden Bug | `QR-A17` @ Prompt Vending Machine near Seminar Hall (`ECORP-17`) | https://github.com/ankitsingh794/ecorp-billing-mess | `main/billing.py` line 3 bug (`3`) + **Closed Issue #2** → `v0.9-legacy/notes.txt` (`fsociety`) → `3fsociety` |
+| **4** | **Q-A17** — The Phantom Branch & Hidden Bug | `QR-A17` @ Printing Vending Machine near Seminar Hall (`ECORP-17`) | https://github.com/ankitsingh794/ecorp-billing-mess | `main/billing.py` line 3 bug (`3`) + **Closed Issue #2** → `v0.9-legacy/notes.txt` (`fsociety`) → `3fsociety` |
 | **5** | **Q-A19** — The Map & The Missing Key | `QR-A19` @ Digital TV Kiosk near Lobby (`MAP-404`) | https://github.com/ankitsingh794/map-404 | `/2019/logs/backup_04/trace_17.py` (patch `SHIFT = 19`, stdin `7391`) → `chrono_404` |
 | **6** | **Q-S02 (L1–L3)** — Operation 404 | `QR-S02` @ 4th Floor near 3rd Lift (Wall with Designs) (`FOUR04-02`) | https://github.com/ankitsingh794/operation-404-mess | L1: `main` deleted `zion_09` in `secrets.env`; L2: **Open Issue #3** (`QLEZWQ`); L3: `construct.log` hex (`nebuchadnezzar`) |
 
@@ -63,7 +63,7 @@ Whitelist these domains on campus Wi-Fi (with `/mirror/<quest-id>` as in-app fal
 ## 6. Campus QR Location UUIDs & App Routes
 | # | Location UUID (QR Payload) | Campus Location | Mapped Code / Quest |
 | :-: | :--- | :--- | :--- |
-| 1 | `894c27ac-0c2b-4b37-a052-29aa00c91b12` | Prompt Vending Machine near Seminar Hall | `QR-A17` (Q-A17) |
+| 1 | `894c27ac-0c2b-4b37-a052-29aa00c91b12` | Printing Vending Machine near Seminar Hall | `QR-A17` (Q-A17) |
 | 2 | `08f68f1c-45e6-44d7-88fa-da7ede208c97` | Main Lobby Counter | `QR-C14` (Q-C14) |
 | 3 | `5a090d1b-2c56-4d1f-ae86-a3c7fb2204aa` | PNB Outside near Gate | `QR-B26` (Q-B26) |
 | 4 | `7cefbdbc-20a4-4349-bd58-e549731bd1a5` | Techno Main Seminar Hall | `QR-A18` (Q-A18) |
@@ -74,11 +74,11 @@ Whitelist these domains on campus Wi-Fi (with `/mirror/<quest-id>` as in-app fal
 | 9 | `09ee664b-9168-405e-9636-8fdaa3b92da7` | Server Room near LAB 10, 5th Floor | `QR-B22` (Q-B22) |
 | 10 | `a930a6ef-8688-4220-800c-e23af4d25783` | 5th Floor Noticeboard near AIML HOD Room | `QR-A10` (Q-A10) |
 | 11 | `236b3ac8-c685-4f87-9eab-cf7224591603` | 3rd Floor EEE Lab near 311 | `QR-C01` (Q-C01) |
-| 12 | `5393da39-c795-4d72-83ef-90fa3ff315ce` | Ground Floor Student Club Noticeboard | `QR-D26` (Q-D26) |
+| 12 | `5393da39-c795-4d72-83ef-90fa3ff315ce` | Takshila 6th floor | `QR-D26` (Q-D26) |
 | 13 | `1ed564f1-1747-4586-bacd-a88dfc1e1ff4` | Library Main Entrance | `QR-D04` (Q-D04) |
 | 14 | `8dd14984-b4c1-4d1a-8f9d-b5d3ed282a6c` | Stationary Shop near 6th Gate | `QR-C27` (Q-C27) |
-| 15 | `33c2fdce-7b2b-4821-ac3b-00822fbdd5a5` | Library Upper Floor / Mezzanine Pillar | `QR-C25` (Q-C25) |
-| 16 | `bef1c9a9-98c4-425d-9937-ae9055444667` | Main Academic Noticeboard / Lobby Screen | `QR-D02` (Q-D02) |
+| 15 | `33c2fdce-7b2b-4821-ac3b-00822fbdd5a5` | Mezzanine Pillar 4th floor | `QR-C25` (Q-C25) |
+| 16 | `bef1c9a9-98c4-425d-9937-ae9055444667` | Lobby Screen | `QR-D02` (Q-D02) |
 | 17 | `33206762-e480-417d-93e0-1fc9ed568b12` | Seminar Hall Back Gate | `QR-D20` (Q-D20) |
 | 18 | `e30ebf87-99db-420d-8f2b-ace8f3952901` | Digital TV Kiosk near Lobby | `QR-A19` (Q-A19) |
 | 19 | `c4a689c2-037e-438b-a360-5d17b3b400a7` | School Building | `QR-C26` (Q-C26) |
