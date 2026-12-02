@@ -111,8 +111,33 @@ Walk to 7 distinct open-sky outdoor spots on your college campus, record each sp
 | **College Geo-Zone #7 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-D10 (30s, PIN: `NETHER-10`) |
 
 ---
-## 7. External Public Websites & Printed Organizer Kit
-* **External Sites to Whitelist on Campus Wi-Fi (with `/mirror/<quest-id>` fallback in app):** `github.com`, `gchq.github.io/CyberChef/`, `dcode.fr`, `regex101.com`, `en.wikipedia.org`, `youtube.com`, `online-python.com`.
+## 7. External Weblinks & Exact Tool Playbook
+
+Every external public website linked across the **114 quests**, which quest(s) use it, **exact input**, **what to do inside the tool**, and **expected output** (also test `/mirror/<quest-id>` fallback on campus Wi-Fi):
+
+| External Weblink | Quest(s) | Exact Input / Data | What to Do in the Website | Expected Output |
+| :--- | :--- | :--- | :--- | :--- |
+| **`https://gchq.github.io/CyberChef/`** | **Q-D09** | `Y29tcGFuaW9uXzgwMDA=` *(from Inspector Source HTML comment)* | Drag **`From Base64`** into Recipe → paste payload into Input. | `companion_8000` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-D24** | `UEFOWkVS` *(from Inspector Header `X-Pager-Word`)* | Drag **`From Base64`** → gives `PANZER` → reverse (`REZNAP`) → strip vowels (`E`, `A`) lowercase. | `rznp` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-D27** | `796b7365756c62` *(Scout 20s Flash-Key)* | Chain **`From Hex`** → **`Reverse`** in Recipe. | `bluesky` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-C26** | `616e746172666e65` *(unlocked by `QR-C26`)* | Chain **`From Hex`** → **`Reverse`** → **`ROT13`** in Recipe. | `rasengan` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-B24** | `T0o0WEsyWlVHST09PT09PQ==` *(Scout 20s Flash-Key)* | Use **`Magic`** wand, or chain **`From Base64`** → **`From Base32`**. | `ryuk42` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-A18** | `bmBpeG9kYGl1` *(unlocked by `QR-A18`)* + key `12` *(from Wikipedia)* | Chain **`From Base64`** → **`XOR`** (Key: `12`, Scheme: **Decimal**). | `bletchley` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-S02 (L3)** | `61726f6870756e7161726d6d6e65` *(from `construct.log` in GitHub repo)* | Chain **`From Hex`** → **`ROT13`**. | `nebuchadnezzar` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-S02 (L4)** | `dWJjd25raw==` *(Artisan)* + key `7` *(unlocked by East Lawn 180s Geo-Hold)* | Chain **`From Base64`** → **`XOR`** (Key: `7`, Scheme: **Decimal**). | `redpill` |
+| **`https://www.dcode.fr/caesar-cipher`** | **Q-D28** | `XJDEPCJ` *(unlocked by `QR-D28`)* | Paste `XJDEPCJ` → click **Brute-Force / Decrypt** → scan shifts for the real English word (`+11` / `-15`). | `mystery` |
+| **`https://www.dcode.fr/vigenere-cipher`** | **Q-C27** | Ciphertext `QWCEBT` *(unlocked by `QR-C27`)*, Key `BILL` | Paste `QWCEBT` → set **Key** = `BILL` → click **Decrypt**. | `portal` |
+| **`https://www.dcode.fr/vigenere-cipher`** | **Q-S02 (L2)** | Ciphertext `QLEZWQ` *(from GitHub Issue #3)*, Key `ELLIOT` | Paste `QLEZWQ` → set **Key** = `ELLIOT` → click **Decrypt**. | `matrix` |
+| **`https://www.dcode.fr/cipher-identifier`** *(→ `tap-code-cipher`)* | **Q-B25** | `. ..... / ... ... / .. .... / .. .. / ... .. / . .` *(from 60s Geo-Hold)* | Paste into **Cipher Identifier** to spot **Tap Code** → open **Tap Code Cipher** (5×5 Polybius grid) and decode. | `enigma` |
+| **`https://regex101.com/`** | **Q-B26** | Regex: `dept=MDR \| code=(lumon_\d{2}) \| status=OK` + 6-line Lumon log block *(from `QR-B26`)* | Set flavor to **PCRE2/ECMAScript**, enable **`g` (global)** flag, paste regex + 6-line test string → take `<3rd_match>_<total_matches>`. | `lumon_08_4` |
+| **`https://en.wikipedia.org/wiki/Alan_Turing`** | **Q-A18** | Search / open Alan Turing article | Look up **Alan Turing's birth year (`1912`)** in the infobox → take last 2 digits (`12`) as the CyberChef XOR Decimal key. | `1912` → `12` |
+| **`https://www.online-python.com/`** | **Q-A19** | Raw `trace_17.py` *(from `github.com/ankitsingh794/map-404/2019/logs/backup_04`)* | Paste `trace_17.py`, patch `SHIFT = ???` → `SHIFT = 19` (from YouTube 0:08 flash), click **Run**, enter `7391` on stdin, lowercase output. | `chrono_404` |
+| **`https://youtu.be/<your-video-id>`** *(Unlisted YouTube)* | **Q-A19** | Scanned via `QR-A19` | Watch **0:08–0:09** top-third flash (`map-404`, `SHIFT = 19`), enable **CC** (`/2019/logs/backup_04`, prime file), scroll bottom of **Description** (`ACCESS_KEY = 7391`). | `map-404` + `SHIFT = 19` + `7391` |
+| **`https://github.com/ankitsingh794/...`** *(6 Public Repos)* | **Q-D26, Q-C25, Q-B23, Q-A17, Q-A19, Q-S02** | Linked via `QR-D26`, `QR-C25`, `QR-B23`, `QR-A17`, `QR-A19`, `QR-S02` | Inspect commit history (`Q-D26`, `Q-B23`, `Q-S02`), Closed PR #1 (`Q-C25`), Closed Issue #2 + `v0.9-legacy` (`Q-A17`), Issue #3 + `construct.log` (`Q-S02`), or Copy Raw `trace_17.py` (`Q-A19`). | `prowler`, `canon_42`, `el_psy_74`, `3fsociety`, `chrono_404`, `zion_09` |
+
+---
+## 8. Campus Wi-Fi Whitelist & Printed Organizer Kit
+* **External Domains to Whitelist on Campus Wi-Fi (with `/mirror/<quest-id>` fallback in app):** `github.com`, `gchq.github.io`, `dcode.fr`, `regex101.com`, `en.wikipedia.org`, `youtube.com`, `youtu.be`, `online-python.com`.
 * **Shop Desk (`3–4` staff):** `2× SHOP-DESK-MAIN` QRs, `1×` printed A3 Tiered Shop Menu, `2×` laptops/tablets on `/admin -> Shop Tab`, `1×` printed Shop Rules sheet.
 * **Guild Reception (`2–3` staff):** `1×` laptop on `/admin` (`QST-XXXX` & S-Rank 5-Code verification) + `1×` Master Backup PIN Sheet (`College QR #1..#27` & `College Geo-Zone #1..#7`).
 * **Main Hall:** `1×` Projector running `/projector`.
