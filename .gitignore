@@ -1,0 +1,6 @@
+# Ignore nested standalone git challenge repositories (pushed individually per GITHUB_PUSH_AND_ISSUES_GUIDE.md)
+repos/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
