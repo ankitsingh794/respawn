@@ -115,13 +115,13 @@ Randomly assigned from your 7 non-building open-sky campus spots (minimum pairwi
 
 | Placeholder Slot | Coordinates to Fill | Quests / Layers Using This Zone |
 | :--- | :--- | :--- |
-| **College Geo-Zone #1 — Main Courtyard (Outdoor)** | `[22.5765329, 88.4273997]` (`10m` radius) | Q-D25 (60s, PIN: `SANCTUM-01`), Q-C19 (45s, PIN: `NERV-19`), Q-B03 (120s, PIN: `ERWIN-03`), Q-B25 (60s, PIN: `TAP-25`), Q-S01-L1 (180s, PIN: `STEIN-01`), Q-S04-L4 (180s, PIN: `APOLLO-2`), Q-S05-L1 (180s, PIN: `TSUK-01`), Q-S07-L1 (180s, PIN: `RUNE-01`), Q-S10-L1 (180s, PIN: `PEARL-01`), Q-SH01-L1 (180s, PIN: `ARISE-01`), Q-SH02-L1 (180s, PIN: `YMIR-01`) |
-| **College Geo-Zone #2 — East Lawn (Outdoor)** | `[22.5774635, 88.4277323]` (`10m` radius) | Q-D07 (30s, PIN: `STARK-07`), Q-C05 (45s, PIN: `GRAND-05`), Q-B21 (150s, PIN: `WAKANDA-21`), Q-S02-L4 (180s, PIN: `ZION-02`), Q-S07-L2 (180s, PIN: `RUNE-02`), Q-S09-L4 (180s, PIN: `SPIDEY-9`), Q-SH04-L2 (180s, PIN: `VEIL-04`) |
-| **College Geo-Zone #3 — Library Courtyard (Outdoor)** | `[22.5757741, 88.4277136]` (`10m` radius) | Q-C16 (120s, PIN: `CIPHER-16`), Q-S05-L4 (180s, PIN: `TSUK-02`), Q-S06-L4 (180s, PIN: `BLADE-06`), Q-SH03-L3 (180s, PIN: `ZERO-03`) |
-| **College Geo-Zone #4 — Auditorium Lawn (Outdoor)** | `[22.5770338, 88.4274571]` (`10m` radius) | Q-C20 (45s, PIN: `GRACE-20`), Q-B14 (60s, PIN: `VINLAND-14`), Q-A02 (180s, PIN: `WINDEN-33`), Q-S03-L2 (180s, PIN: `PROF-02`), Q-S10-L3 (180s, PIN: `PEARL-02`), Q-SH02-L3 (180s, PIN: `YMIR-02`) |
-| **College Geo-Zone #5 — Sports Ground (Outdoor)** | `[22.5761824, 88.4276177]` (`10m` radius) | Q-B08 (60s, PIN: `DUNE-08`), Q-A08 (180s, PIN: `BIWA-08`), Q-S04-L2 (180s, PIN: `APOLLO-1`), Q-S08-L3 (180s, PIN: `RAVEN-08`), Q-SH01-L3 (180s, PIN: `ARISE-02`) |
-| **College Geo-Zone #6 — Canteen Archway (Outdoor)** | `[22.5761286, 88.4271768]` (`10m` radius) | Q-D16 (45s, PIN: `GONDOR-16`) |
-| **College Geo-Zone #7 — Sports Ground Edge (Outdoor)** | `[22.5765443, 88.4280881]` (`10m` radius) | Q-D10 (30s, PIN: `NETHER-10`) |
+| **College Geo-Zone #1 (Find the place where the compass points)** | `[22.5765329, 88.4273997]` (`10m` radius) | Q-D25 (60s, PIN: `SANCTUM-01`), Q-C19 (45s, PIN: `NERV-19`), Q-B03 (120s, PIN: `ERWIN-03`), Q-B25 (60s, PIN: `TAP-25`), Q-S01-L1 (180s, PIN: `STEIN-01`), Q-S04-L4 (180s, PIN: `APOLLO-2`), Q-S05-L1 (180s, PIN: `TSUK-01`), Q-S07-L1 (180s, PIN: `RUNE-01`), Q-S10-L1 (180s, PIN: `PEARL-01`), Q-SH01-L1 (180s, PIN: `ARISE-01`), Q-SH02-L1 (180s, PIN: `YMIR-01`) |
+| **College Geo-Zone #2 (Find the place where the compass points)** | `[22.5774635, 88.4277323]` (`10m` radius) | Q-D07 (30s, PIN: `STARK-07`), Q-C05 (45s, PIN: `GRAND-05`), Q-B21 (150s, PIN: `WAKANDA-21`), Q-S02-L4 (180s, PIN: `ZION-02`), Q-S07-L2 (180s, PIN: `RUNE-02`), Q-S09-L4 (180s, PIN: `SPIDEY-9`), Q-SH04-L2 (180s, PIN: `VEIL-04`) |
+| **College Geo-Zone #3 (Find the place where the compass points)** | `[22.5757741, 88.4277136]` (`10m` radius) | Q-C16 (120s, PIN: `CIPHER-16`), Q-S05-L4 (180s, PIN: `TSUK-02`), Q-S06-L4 (180s, PIN: `BLADE-06`), Q-SH03-L3 (180s, PIN: `ZERO-03`) |
+| **College Geo-Zone #4 (Find the place where the compass points)** | `[22.5770338, 88.4274571]` (`10m` radius) | Q-C20 (45s, PIN: `GRACE-20`), Q-B14 (60s, PIN: `VINLAND-14`), Q-A02 (180s, PIN: `WINDEN-33`), Q-S03-L2 (180s, PIN: `PROF-02`), Q-S10-L3 (180s, PIN: `PEARL-02`), Q-SH02-L3 (180s, PIN: `YMIR-02`) |
+| **College Geo-Zone #5 (Find the place where the compass points)** | `[22.5761824, 88.4276177]` (`10m` radius) | Q-B08 (60s, PIN: `DUNE-08`), Q-A08 (180s, PIN: `BIWA-08`), Q-S04-L2 (180s, PIN: `APOLLO-1`), Q-S08-L3 (180s, PIN: `RAVEN-08`), Q-SH01-L3 (180s, PIN: `ARISE-02`) |
+| **College Geo-Zone #6 (Find the place where the compass points)** | `[22.5761286, 88.4271768]` (`10m` radius) | Q-D16 (45s, PIN: `GONDOR-16`) |
+| **College Geo-Zone #7 (Find the place where the compass points)** | `[22.5765443, 88.4280881]` (`10m` radius) | Q-D10 (30s, PIN: `NETHER-10`) |
 
 ---
 ## 7. External Weblinks & Exact Tool Playbook
@@ -137,7 +137,7 @@ Every external public website linked across the **114 quests**, which quest(s) u
 | **`https://gchq.github.io/CyberChef/`** | **Q-B24** | `T0o0WEsyWlVHST09PT09PQ==` *(Scout 20s Flash-Key)* | Use **`Magic`** wand, or chain **`From Base64`** → **`From Base32`**. | `ryuk42` |
 | **`https://gchq.github.io/CyberChef/`** | **Q-A18** | `bmBpeG9kYGl1` *(unlocked by `QR-A18`)* + key `12` *(from Wikipedia)* | Chain **`From Base64`** → **`XOR`** (Key: `12`, Scheme: **Decimal**). | `bletchley` |
 | **`https://gchq.github.io/CyberChef/`** | **Q-S02 (L3)** | `61726f6870756e7161726d6d6e65` *(from `construct.log` in GitHub repo)* | Chain **`From Hex`** → **`ROT13`**. | `nebuchadnezzar` |
-| **`https://gchq.github.io/CyberChef/`** | **Q-S02 (L4)** | `dWJjd25raw==` *(Artisan)* + key `7` *(unlocked by East Lawn 180s Geo-Hold)* | Chain **`From Base64`** → **`XOR`** (Key: `7`, Scheme: **Decimal**). | `redpill` |
+| **`https://gchq.github.io/CyberChef/`** | **Q-S02 (L4)** | `dWJjd25raw==` *(Artisan)* + key `7` *(unlocked by 180s Compass Geo-Hold)* | Chain **`From Base64`** → **`XOR`** (Key: `7`, Scheme: **Decimal**). | `redpill` |
 | **`https://www.dcode.fr/caesar-cipher`** | **Q-D28** | `XJDEPCJ` *(unlocked by `QR-D28`)* | Paste `XJDEPCJ` → click **Brute-Force / Decrypt** → scan shifts for the real English word (`+11` / `-15`). | `mystery` |
 | **`https://www.dcode.fr/vigenere-cipher`** | **Q-C27** | Ciphertext `QWCEBT` *(unlocked by `QR-C27`)*, Key `BILL` | Paste `QWCEBT` → set **Key** = `BILL` → click **Decrypt**. | `portal` |
 | **`https://www.dcode.fr/vigenere-cipher`** | **Q-S02 (L2)** | Ciphertext `QLEZWQ` *(from GitHub Issue #3)*, Key `ELLIOT` | Paste `QLEZWQ` → set **Key** = `ELLIOT` → click **Decrypt**. | `matrix` |
