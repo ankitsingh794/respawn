@@ -111,17 +111,17 @@ Place these **14 PNGs** in `/public/assets/quests/`:
 ---
 ## 6. Outdoor Campus Geo-Zones (**7 Slots: `College Geo-Zone #1` – `#7`**)
 
-Walk to 7 distinct open-sky outdoor spots on your college campus, record each spot's real `[lat, lng]`, and paste them into `/config/quests.json`:
+Randomly assigned from your 7 non-building open-sky campus spots (minimum pairwise spacing `44.94 m` — zero overlap at `10 m` radius; University building spot excluded):
 
 | Placeholder Slot | Coordinates to Fill | Quests / Layers Using This Zone |
 | :--- | :--- | :--- |
-| **College Geo-Zone #1 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-D25 (60s, PIN: `SANCTUM-01`), Q-C19 (45s, PIN: `NERV-19`), Q-B03 (120s, PIN: `ERWIN-03`), Q-B25 (60s, PIN: `TAP-25`), Q-S01-L1 (180s, PIN: `STEIN-01`), Q-S04-L4 (180s, PIN: `APOLLO-2`), Q-S05-L1 (180s, PIN: `TSUK-01`), Q-S07-L1 (180s, PIN: `RUNE-01`), Q-S10-L1 (180s, PIN: `PEARL-01`), Q-SH01-L1 (180s, PIN: `ARISE-01`), Q-SH02-L1 (180s, PIN: `YMIR-01`) |
-| **College Geo-Zone #2 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-D07 (30s, PIN: `STARK-07`), Q-C05 (45s, PIN: `GRAND-05`), Q-B21 (150s, PIN: `WAKANDA-21`), Q-S02-L4 (180s, PIN: `ZION-02`), Q-S07-L2 (180s, PIN: `RUNE-02`), Q-S09-L4 (180s, PIN: `SPIDEY-9`), Q-SH04-L2 (180s, PIN: `VEIL-04`) |
-| **College Geo-Zone #3 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-C16 (120s, PIN: `CIPHER-16`), Q-S05-L4 (180s, PIN: `TSUK-02`), Q-S06-L4 (180s, PIN: `BLADE-06`), Q-SH03-L3 (180s, PIN: `ZERO-03`) |
-| **College Geo-Zone #4 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-C20 (45s, PIN: `GRACE-20`), Q-B14 (60s, PIN: `VINLAND-14`), Q-A02 (180s, PIN: `WINDEN-33`), Q-S03-L2 (180s, PIN: `PROF-02`), Q-S10-L3 (180s, PIN: `PEARL-02`), Q-SH02-L3 (180s, PIN: `YMIR-02`) |
-| **College Geo-Zone #5 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-B08 (60s, PIN: `DUNE-08`), Q-A08 (180s, PIN: `BIWA-08`), Q-S04-L2 (180s, PIN: `APOLLO-1`), Q-S08-L3 (180s, PIN: `RAVEN-08`), Q-SH01-L3 (180s, PIN: `ARISE-02`) |
-| **College Geo-Zone #6 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-D16 (45s, PIN: `GONDOR-16`) |
-| **College Geo-Zone #7 (Outdoor)** | `[YOUR_LAT, YOUR_LNG]` (`25m` radius) | Q-D10 (30s, PIN: `NETHER-10`) |
+| **College Geo-Zone #1 — Main Courtyard (Outdoor)** | `[22.5765329, 88.4273997]` (`10m` radius) | Q-D25 (60s, PIN: `SANCTUM-01`), Q-C19 (45s, PIN: `NERV-19`), Q-B03 (120s, PIN: `ERWIN-03`), Q-B25 (60s, PIN: `TAP-25`), Q-S01-L1 (180s, PIN: `STEIN-01`), Q-S04-L4 (180s, PIN: `APOLLO-2`), Q-S05-L1 (180s, PIN: `TSUK-01`), Q-S07-L1 (180s, PIN: `RUNE-01`), Q-S10-L1 (180s, PIN: `PEARL-01`), Q-SH01-L1 (180s, PIN: `ARISE-01`), Q-SH02-L1 (180s, PIN: `YMIR-01`) |
+| **College Geo-Zone #2 — East Lawn (Outdoor)** | `[22.5774635, 88.4277323]` (`10m` radius) | Q-D07 (30s, PIN: `STARK-07`), Q-C05 (45s, PIN: `GRAND-05`), Q-B21 (150s, PIN: `WAKANDA-21`), Q-S02-L4 (180s, PIN: `ZION-02`), Q-S07-L2 (180s, PIN: `RUNE-02`), Q-S09-L4 (180s, PIN: `SPIDEY-9`), Q-SH04-L2 (180s, PIN: `VEIL-04`) |
+| **College Geo-Zone #3 — Library Courtyard (Outdoor)** | `[22.5757741, 88.4277136]` (`10m` radius) | Q-C16 (120s, PIN: `CIPHER-16`), Q-S05-L4 (180s, PIN: `TSUK-02`), Q-S06-L4 (180s, PIN: `BLADE-06`), Q-SH03-L3 (180s, PIN: `ZERO-03`) |
+| **College Geo-Zone #4 — Auditorium Lawn (Outdoor)** | `[22.5770338, 88.4274571]` (`10m` radius) | Q-C20 (45s, PIN: `GRACE-20`), Q-B14 (60s, PIN: `VINLAND-14`), Q-A02 (180s, PIN: `WINDEN-33`), Q-S03-L2 (180s, PIN: `PROF-02`), Q-S10-L3 (180s, PIN: `PEARL-02`), Q-SH02-L3 (180s, PIN: `YMIR-02`) |
+| **College Geo-Zone #5 — Sports Ground (Outdoor)** | `[22.5761824, 88.4276177]` (`10m` radius) | Q-B08 (60s, PIN: `DUNE-08`), Q-A08 (180s, PIN: `BIWA-08`), Q-S04-L2 (180s, PIN: `APOLLO-1`), Q-S08-L3 (180s, PIN: `RAVEN-08`), Q-SH01-L3 (180s, PIN: `ARISE-02`) |
+| **College Geo-Zone #6 — Canteen Archway (Outdoor)** | `[22.5761286, 88.4271768]` (`10m` radius) | Q-D16 (45s, PIN: `GONDOR-16`) |
+| **College Geo-Zone #7 — Sports Ground Edge (Outdoor)** | `[22.5765443, 88.4280881]` (`10m` radius) | Q-D10 (30s, PIN: `NETHER-10`) |
 
 ---
 ## 7. External Weblinks & Exact Tool Playbook
