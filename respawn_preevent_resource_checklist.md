@@ -27,50 +27,63 @@ All printed QR posters encode a clean URL under your own event domain (`https://
 | **College QR #2** | `QR-D04` | Q-D04 — The Marauder's Header | `https://<your-app-domain>/qr/QR-D04` → POST `/api/qr/scan` (`codeId=QR-D04`) -> Unlocks in-app stage data: Live 403 Response & Hidden HTTP Headers | `MOONY-04` |
 | **College QR #3** | `QR-D13` | Q-D13 — Hextech Vault Cookie | `https://<your-app-domain>/qr/QR-D13` → POST `/api/qr/scan` (`codeId=QR-D13`) -> Unlocks in-app stage data: hex_charge Cookie in Storage | `JINX-13` |
 | **College QR #4** | `QR-D20` | Q-D20 — Zanpakuto Channel | `https://<your-app-domain>/qr/QR-D20` → POST `/api/qr/scan` (`codeId=QR-D20`) -> Unlocks in-app stage data: Static-Covered Zanpakuto RGB Image | `BLEACH-20` |
-| **College QR #5** | `QR-D26` | Q-D26 — The Rookie's First Commit | `https://<your-app-domain>/qr/QR-D26` → Redirects/Opens App Payload -> External URL: https://github.com/&lt;your-org&gt;/rookie-commit-d26 | `MILES-26` |
+| **College QR #5** | `QR-D26` | Q-D26 — The Rookie's First Commit | `https://<your-app-domain>/qr/QR-D26` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/rookie-commit-d26` | `MILES-26` |
 | **College QR #6** | `QR-D28` | Q-D28 — Journal 3's Unknown Shift | `https://<your-app-domain>/qr/QR-D28` → POST `/api/qr/scan` (`codeId=QR-D28`) -> Unlocks in-app stage data: Ciphertext: `XJDEPCJ` | `DIPPER-28` |
 | **College QR #7** | `QR-C01` | Q-C01 — The Divergence Meter | `https://<your-app-domain>/qr/QR-C01` → POST `/api/qr/scan` (`codeId=QR-C01`) -> Unlocks in-app stage data: worldline_seed Cookie in Storage | `SG-01` |
 | **College QR #8** | `QR-C07` | Q-C07 — Earth-1610 Collider Glitch | `https://<your-app-domain>/qr/QR-C07` → POST `/api/qr/scan` (`codeId=QR-C07`) -> Unlocks in-app stage data: Dual-Channel RGB Blueprint Image | `SPIDER-07` |
 | **College QR #9** | `QR-C10` | Q-C10 — Aincrad Floor 75 Header | `https://<your-app-domain>/qr/QR-C10` → POST `/api/qr/scan` (`codeId=QR-C10`) -> Unlocks in-app stage data: X-Aincrad-Key HTTP Header | `SAO-10` |
 | **College QR #10** | `QR-C14` | Q-C14 — Vought Header Gate | `https://<your-app-domain>/qr/QR-C14` → POST `/api/qr/scan` (`codeId=QR-C14`) -> Unlocks in-app stage data: /vought-files API Console Endpoint | `VOUGHT-14` |
-| **College QR #11** | `QR-C25` | Q-C25 — The Pull Request Trap | `https://<your-app-domain>/qr/QR-C25` → Redirects/Opens App Payload -> External URL: https://github.com/&lt;your-org&gt;/spider-society-logs | `MIGUEL-25` |
+| **College QR #11** | `QR-C25` | Q-C25 — The Pull Request Trap | `https://<your-app-domain>/qr/QR-C25` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/spider-society-logs` | `MIGUEL-25` |
 | **College QR #12** | `QR-C26` | Q-C26 — The Chunin CyberChef Recipe | `https://<your-app-domain>/qr/QR-C26` → POST `/api/qr/scan` (`codeId=QR-C26`) -> Unlocks in-app stage data: Hex Payload: `616e746172666e65` | `SHIKA-26` |
 | **College QR #13** | `QR-C27` | Q-C27 — Bill's French Cipher Box | `https://<your-app-domain>/qr/QR-C27` → POST `/api/qr/scan` (`codeId=QR-C27`) -> Unlocks in-app stage data: Ciphertext: `QWCEBT` | `BILL-27` |
 | **College QR #14** | `QR-B02` | Q-B02 — The Royal Mint Firewall | `https://<your-app-domain>/qr/QR-B02` → POST `/api/qr/scan` (`codeId=QR-B02`) -> Unlocks in-app stage data: Royal Mint Firewall Rules & API Endpoint | `DALI-02` |
 | **College QR #15** | `QR-B06` | Q-B06 — The TARDIS Redirect Paradox | `https://<your-app-domain>/qr/QR-B06` → POST `/api/qr/scan` (`codeId=QR-B06`) -> Unlocks in-app stage data: 302 Redirect Chain in Arcane Inspector | `TARDIS-06` |
 | **College QR #16** | `QR-B18` | Q-B18 — Fight Club's First Rule | `https://<your-app-domain>/qr/QR-B18` → POST `/api/qr/scan` (`codeId=QR-B18`) -> Unlocks in-app stage data: Paper Street API Console Sandbox | `SOAP-18` |
 | **College QR #17** | `QR-B22` | Q-B22 — TVA Multiverse Merge | `https://<your-app-domain>/qr/QR-B22` → POST `/api/qr/scan` (`codeId=QR-B22`) -> Unlocks in-app stage data: Sacred Timeline Git Commit DAG | `TVA-22` |
-| **College QR #18** | `QR-B23` | Q-B23 — The Reverted Commit | `https://<your-app-domain>/qr/QR-B23` → Redirects/Opens App Payload -> External URL: https://github.com/&lt;your-org&gt;/phonewave-lab-mess | `DARU-23` |
+| **College QR #18** | `QR-B23` | Q-B23 — The Reverted Commit | `https://<your-app-domain>/qr/QR-B23` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/phonewave-lab-mess` | `DARU-23` |
 | **College QR #19** | `QR-B26` | Q-B26 — Lumon Live Regex Hunt | `https://<your-app-domain>/qr/QR-B26` → POST `/api/qr/scan` (`codeId=QR-B26`) -> Unlocks in-app stage data: 6-line Lumon log block | `LUMON-26` |
 | **College QR #20** | `QR-A01` | Q-A01 — The 5/9 Hack | `https://<your-app-domain>/qr/QR-A01` → POST `/api/qr/scan` (`codeId=QR-A01`) -> Unlocks in-app stage data: 3 Out-of-Order Packets & JWT Cookies | `FSOC-01` |
 | **College QR #21** | `QR-A05` | Q-A05 — The Enies Lobby Handcuff Key | `https://<your-app-domain>/qr/QR-A05` → POST `/api/qr/scan` (`codeId=QR-A05`) -> Unlocks in-app stage data: EXIF Handcuff Key Table | `ROBIN-05` |
 | **College QR #22** | `QR-A09` | Q-A09 — The Recon Photo of Hut 6 | `https://<your-app-domain>/qr/QR-A09` → POST `/api/qr/scan` (`codeId=QR-A09`) -> Unlocks in-app stage data: Dual-Channel RAF Recon Photo | `HUT6-09` |
 | **College QR #23** | `QR-A10` | Q-A10 — The MIT Paper of 1977 | `https://<your-app-domain>/qr/QR-A10` → POST `/api/qr/scan` (`codeId=QR-A10`) -> Unlocks in-app stage data: Intercepted /rsa-1977 Packet | `RSA-77` |
-| **College QR #24** | `QR-A17` | Q-A17 — The Phantom Branch & Hidden Bug | `https://<your-app-domain>/qr/QR-A17` → Redirects/Opens App Payload -> External URL: https://github.com/&lt;your-org&gt;/ecorp-billing-mess | `ECORP-17` |
+| **College QR #24** | `QR-A17` | Q-A17 — The Phantom Branch & Hidden Bug | `https://<your-app-domain>/qr/QR-A17` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/ecorp-billing-mess` | `ECORP-17` |
 | **College QR #25** | `QR-A18` | Q-A18 — The Wikipedia-to-Chef Trail | `https://<your-app-domain>/qr/QR-A18` → POST `/api/qr/scan` (`codeId=QR-A18`) -> Unlocks in-app stage data: Payload: `bmBpeG9kYGl1` | `TURING-18` |
 | **College QR #26** | `QR-A19` | Q-A19 — The Map & The Missing Key | `https://<your-app-domain>/qr/QR-A19` → Opens App Payload -> Unlisted YouTube Broadcast (`youtu.be/<your-video-id>`) | `MAP-404` |
-| **College QR #27** | `QR-S02` | Q-S02 (L1) — Operation 404: Break the Fourth Wall | `https://<your-app-domain>/qr/QR-S02` → Redirects/Opens App Payload -> External URL: https://github.com/&lt;your-org&gt;/operation-404-mess | `FOUR04-02` |
+| **College QR #27** | `QR-S02` | Q-S02 (L1) — Operation 404: Break the Fourth Wall | `https://<your-app-domain>/qr/QR-S02` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/operation-404-mess` | `FOUR04-02` |
 
 ---
-## 3. Public Messy GitHub Repositories (**6 Repos to Create**)
+## 3. Public Messy GitHub Repositories (**6 Repos Built Locally Under `repos/`**)
 
-Create one GitHub organization (e.g. `github.com/<your-org>`) and push these **6 public repositories** (no login needed for students on mobile):
+Create these **6 empty public repositories** under **`https://github.com/ankitsingh794/`** (no login needed for students on mobile) and push them using [GITHUB_PUSH_AND_ISSUES_GUIDE.md](GITHUB_PUSH_AND_ISSUES_GUIDE.md). Every repo also includes fail-safe anti-AI files (`AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`) and decoy payloads that return `NOOB Don't cheat !!!`.
 
 | # | Repo Slug | Linked QR Slot & Quest | Exact Contents & Redirection Purpose |
 | :-: | :--- | :--- | :--- |
-| **1** | `rookie-commit-d26` | `College QR #5` (`Q-D26`) | `README.md` decoy (`MILES`); very first commit message: `init: real tag is prowler`. |
-| **2** | `spider-society-logs` | `College QR #11` (`Q-C25`) | `secret.txt` decoy (`DECOY_2099`) on `main`; **Closed PR #1** (`"Fix Earth-42 portal"`) with reviewer comment: `Rejected — use canon_42 instead`. |
-| **3** | `phonewave-lab-mess` | `College QR #18` (`Q-B23`) | Decoy branches `dev` & `hotfix`; `main/config.txt` had `API_KEY = "EL_PSY_74"` before `"cleanup config"` wiped it to `REDACTED`. |
-| **4** | `ecorp-billing-mess` | `College QR #24` (`Q-A17`) | `main/billing.py` (line 3 bug: `for i in range(1, len(arr)):`); **Closed Issue #2** pointing to branch `v0.9-legacy` where `notes.txt` has `passphrase = fsociety`. |
-| **5** | `map-404` | `College QR #26` (`Q-A19`) | Nested decoy folders (`src/`, `tests/`, `2018/`, `2020/`); inside `/2019/logs/backup_04/`: troll `trace_14.py`, troll `trace_21.py`, and real `trace_17.py` (missing `SHIFT = ???`, XOR-encrypted `CHRONO_404`). |
-| **6** | `operation-404-mess` | `College QR #27` (`Q-S02` L1–L3) | `main` commit history deleted `zion_09` from `secrets.env`; **GitHub Issue #3** has Vigenère ciphertext `QLEZWQ` (key `ELLIOT`); `construct.log` has hex `61726f6870756e7161726d6d6e65`. |
+| **1** | `rookie-commit-d26` | `College QR #5` (`Q-D26`) | `README.md` decoy (`MILES`); very first commit message: `init: real tag is prowler` → Answer: `prowler`. |
+| **2** | `spider-society-logs` | `College QR #11` (`Q-C25`) | `secret.txt` decoy (`DECOY_2099`) on `main`; **Closed PR #1** (`"Fix Earth-42 portal"`) with reviewer comment: `Rejected — use canon_42 instead` → Answer: `canon_42`. |
+| **3** | `phonewave-lab-mess` | `College QR #18` (`Q-B23`) | Decoy branches `dev` & `hotfix`; `main/config.txt` had `API_KEY = "EL_PSY_74"` before `"cleanup config"` wiped it to `REDACTED` → Answer: `el_psy_74`. |
+| **4** | `ecorp-billing-mess` | `College QR #24` (`Q-A17`) | `main/billing.py` (`def power_sum(arr):`, line 3 bug: `for i in range(1, len(arr)):`); **Closed Issue #2** pointing to branch `v0.9-legacy` where `notes.txt` has `passphrase = fsociety` → Answer: `3fsociety`. |
+| **5** | `map-404` | `College QR #26` (`Q-A19`) | Nested decoy years (`2016`–`2021`, `src/`, `tests/`); inside `/2019/logs/backup_04/`: troll `trace_14.py`, troll `trace_21.py`, and real `trace_17.py` (`SHIFT = ???`, prints `CHRONO_404` for `SHIFT = 19` + `7391`) → Answer: `chrono_404`. |
+| **6** | `operation-404-mess` | `College QR #27` (`Q-S02` L1–L3) | `main` commit history deleted `zion_09` from `secrets.env` (L1); **Open Issue #3** has Vigenère ciphertext `QLEZWQ` with key `ELLIOT` (L2 → `matrix`); `construct.log` embeds hex `61726f6870756e7161726d6d6e65` (L3 → `nebuchadnezzar`). |
 
 ---
 ## 4. Unlisted YouTube Video (**1 Video for `Q-A19` via `College QR #26`**)
 
 * **Video Spec:** 18 seconds, 720p (~3 MB), dark CRT glitch aesthetic, set to **Unlisted**.
-* **Frame Flash (`0:08 – 0:09`, 0.9s in TOP THIRD of screen):** `REPO: github.com/<your-org>/map-404` + `PATCH: SHIFT = 19`.
-* **Manual `.srt` Subtitles:** Upload the exact 3-cue `.srt` file from `Respawn_Map_And_Missing_Key_Quest.md` (do **not** use Auto-CC).
+* **Frame Flash (`0:08 – 0:09`, 0.9s in TOP THIRD of screen so mobile player controls don't cover it):** `REPO: github.com/ankitsingh794/map-404` + `PATCH: SHIFT = 19`.
+* **Manual `.srt` Subtitles (Upload manually — disable/delete Auto-CC):**
+  ```srt
+  1
+  00:00:01,000 --> 00:00:05,500
+  [ARCHIVE 404] Ignore 2016, 2017, 2018, and 2020 decoys. Navigate to /2019/logs/backup_04.
+
+  2
+  00:00:06,000 --> 00:00:11,500
+  [ARCHIVE 404] Ignore composite traps. Copy Raw on the PRIME-numbered trace script only.
+
+  3
+  00:00:12,000 --> 00:00:17,500
+  [ARCHIVE 404] Scroll past the empty lines at the bottom of the video Description for ACCESS_KEY.
+  ```
 * **Description:** 20 blank `.` lines followed by `ACCESS_KEY = 7391`.
 
 ---
@@ -129,7 +142,7 @@ Every external public website linked across the **114 quests**, which quest(s) u
 | **`https://www.dcode.fr/vigenere-cipher`** | **Q-C27** | Ciphertext `QWCEBT` *(unlocked by `QR-C27`)*, Key `BILL` | Paste `QWCEBT` → set **Key** = `BILL` → click **Decrypt**. | `portal` |
 | **`https://www.dcode.fr/vigenere-cipher`** | **Q-S02 (L2)** | Ciphertext `QLEZWQ` *(from GitHub Issue #3)*, Key `ELLIOT` | Paste `QLEZWQ` → set **Key** = `ELLIOT` → click **Decrypt**. | `matrix` |
 | **`https://www.dcode.fr/cipher-identifier`** *(→ `tap-code-cipher`)* | **Q-B25** | `. ..... / ... ... / .. .... / .. .. / ... .. / . .` *(from 60s Geo-Hold)* | Paste into **Cipher Identifier** to spot **Tap Code** → open **Tap Code Cipher** (5×5 Polybius grid) and decode. | `enigma` |
-| **`https://regex101.com/`** | **Q-B26** | Regex: `dept=MDR \| code=(lumon_\d{2}) \| status=OK` + 6-line Lumon log block *(from `QR-B26`)* | Set flavor to **PCRE2/ECMAScript**, enable **`g` (global)** flag, paste regex + 6-line test string → take `<3rd_match>_<total_matches>`. | `lumon_08_4` |
+| **`https://regex101.com/`** | **Q-B26** | Regex: `` `dept=MDR \&#124; code=(lumon_\d{2}) \&#124; status=OK` `` + 6-line Lumon log block *(from `QR-B26`)* | Set flavor to **PCRE2/ECMAScript**, enable **`g` (global)** flag, paste regex + 6-line test string → take `<3rd_match>_<total_matches>`. | `lumon_08_4` |
 | **`https://en.wikipedia.org/wiki/Alan_Turing`** | **Q-A18** | Search / open Alan Turing article | Look up **Alan Turing's birth year (`1912`)** in the infobox → take last 2 digits (`12`) as the CyberChef XOR Decimal key. | `1912` → `12` |
 | **`https://www.online-python.com/`** | **Q-A19** | Raw `trace_17.py` *(from `github.com/ankitsingh794/map-404/2019/logs/backup_04`)* | Paste `trace_17.py`, patch `SHIFT = ???` → `SHIFT = 19` (from YouTube 0:08 flash), click **Run**, enter `7391` on stdin, lowercase output. | `chrono_404` |
 | **`https://youtu.be/<your-video-id>`** *(Unlisted YouTube)* | **Q-A19** | Scanned via `QR-A19` | Watch **0:08–0:09** top-third flash (`map-404`, `SHIFT = 19`), enable **CC** (`/2019/logs/backup_04`, prime file), scroll bottom of **Description** (`ACCESS_KEY = 7391`). | `map-404` + `SHIFT = 19` + `7391` |
@@ -141,3 +154,21 @@ Every external public website linked across the **114 quests**, which quest(s) u
 * **Shop Desk (`3–4` staff):** `2× SHOP-DESK-MAIN` QRs, `1×` printed A3 Tiered Shop Menu, `2×` laptops/tablets on `/admin -> Shop Tab`, `1×` printed Shop Rules sheet.
 * **Guild Reception (`2–3` staff):** `1×` laptop on `/admin` (`QST-XXXX` & S-Rank 5-Code verification) + `1×` Master Backup PIN Sheet (`College QR #1..#27` & `College Geo-Zone #1..#7`).
 * **Main Hall:** `1×` Projector running `/projector`.
+
+---
+## 9. Pre-Event End-to-End Verification Runbook (Do These in Order)
+1. **Sync Patched Quest Data & Stego PNGs into Your Deployed App:**
+   - Ensure your app's `quests_master_final.json` includes the Quest Bank fixes (`Q-B11` = `-7`, `Q-B25` tap code = `. ..... / ... ... / .. .... / .. .. / ... .. / . .`, `Q-B26` escaped regex `\|`, `Q-C19` sequential relay `Sage's Insight`, `Q-D13` & `Q-D28` QR-leak removals, `Q-A06` header leak fix, and `ankitsingh794` repo URLs).
+   - Copy all 14 PNGs from `public/assets/quests/` into your app's `/public/assets/quests/` and verify your in-app RGB viewer isolates Red/Green/Blue cleanly on `q_d20_zanpakuto.png` and `q_a12_westworld.png`.
+2. **Push the 6 Challenge Repos & Create PR/Issues (`ankitsingh794`):**
+   - Push all 6 repos under `repos/` per [GITHUB_PUSH_AND_ISSUES_GUIDE.md](GITHUB_PUSH_AND_ISSUES_GUIDE.md), confirm `main` is the default branch on all 6, and create **Closed PR #1** (`spider-society-logs`), **Closed Issue #2** (`ecorp-billing-mess`), and **Open Issue #3** (`operation-404-mess`) in exact order.
+   - Open all 6 URLs in an **incognito mobile browser** (logged out) to verify public visibility and commit/PR/issue navigation.
+3. **Create & Upload the `Q-A19` Unlisted YouTube Video:**
+   - Render the 18s 720p video with the `0:08–0:09` top-third flash, upload as **Unlisted**, upload the 3-cue `.srt` (disable Auto-CC), paste the 20 `.` lines + `ACCESS_KEY = 7391` description, test playback on mobile, then plug `https://youtu.be/<your-video-id>` into `Q-A19` (`QR-A19`).
+4. **Deploy to Free Host & Lock Campus Coordinates:**
+   - Deploy the web app (e.g., Vercel/Render) to get `<your-deployed-domain>`.
+   - Walk to 7 open-sky outdoor campus spots to record real `[lat, lng]` for `College Geo-Zone #1`–`#7` (`25m` radius), assign landmarks for `College QR #1`–`#27`, and verify mobile 4G/Wi-Fi signal at every spot.
+5. **Generate & Print the 28 QR Posters (Zero PINs on Posters):**
+   - Encode `https://<your-deployed-domain>/qr/<CODE_ID>` into 28 posters (`SHOP-DESK-MAIN` ×2 + `QR-D02`..`QR-S02`), keeping Fallback PINs strictly in `/admin` and the Reception Master PIN Sheet.
+6. **Final Mobile Dry Run (Android Chrome + iOS Safari on Campus Wi-Fi):**
+   - Test 1 In-App Unlock QR (`QR-D20`), 1 External-Redirect QR (`QR-A19` YouTube & `QR-D26` GitHub), 1 Geo-Zone hold + Fallback PIN, 1 full Shop Desk loop (`SHOP-DESK-MAIN` → `/admin -> Shop Tab` → Grant & Deduct → 60s Undo Refund), all 7 external tool domains (plus `/mirror/<quest-id>`), `/projector` Blinding Surge (min 100), and Final-10-Min Sabotage Lock.
