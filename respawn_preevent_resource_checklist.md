@@ -1,55 +1,55 @@
 # Respawn: The Beginning After the End — Complete Pre-Event Resource & QR Redirection Checklist
 
 > **Purpose:** Every external, digital, and physical resource required **besides the game web app itself** across all **114 quests** and the **On-Site Rift Shop**.
-> **Custom Campus Placeholders:** All generic building names have been stripped out and replaced with numbered slots (**`College QR #1`–`#27`** and **`College Geo-Zone #1`–`#7`**) so you can map them directly to your own college landmarks. Every slot is synced 1-to-1 with `quests_master_final.json`.
+> **Campus Mapping:** All **28 QR Location UUIDs** are mapped 1-to-1 to your real college campus locations (`SHOP-DESK-MAIN` + `QR-D02`..`QR-S02`) and synced across the Quest Bank (`Tier D`–`Tier S`). Only the **7 Outdoor Geo-Zones** (`College Geo-Zone #1`–`#7`) still require on-site `[lat, lng]` coordinates.
 
 ---
 ## 1. How QR Redirection Works (In-App vs. External)
-All printed QR posters encode a clean URL under your own event domain (`https://<your-app-domain>/qr/<CODE_ID>`). When a player scans it with the **in-app QR Scanner** (or their phone camera):
-1. **In-App Unlock QRs:** The app calls `POST /api/qr/scan` with `codeId`, verifies the team has that quest active, and immediately unlocks the hidden role payload (cookies, headers, RGB image, API endpoint, etc.) on the appropriate teammate's screen.
+All 28 printed QR posters encode their **Location UUID** (or `https://<your-app-domain>/qr/<LOCATION_UUID>`). When a player scans it with the **in-app QR Scanner** (or their phone camera):
+1. **In-App Unlock QRs:** The app resolves the scanned `locationUuid` → `codeId` via `POST /api/qr/scan`, verifies the team has that quest active, and immediately unlocks the hidden role payload (cookies, headers, RGB image, API endpoint, etc.) on the appropriate teammate's screen.
 2. **External-Redirect QRs:** After verifying the active quest, the app automatically displays/opens the external target URL (**GitHub messy repo** or **Unlisted YouTube video**) in a new browser tab while keeping the team's quest timer/state active.
-3. **Shop Desk QR (`SHOP-DESK-MAIN`):** Scans straight into `POST /api/shop/checkin`, popping the team's live card to the top of `/admin -> Shop Tab` with zero room codes.
+3. **Shop Desk QR (`SHOP-DESK-MAIN` · `bc83eb3b-ecdf-4a9c-a065-fd445144cc3b`):** Scans straight into `POST /api/shop/checkin`, popping the team's live card to the top of `/admin -> Shop Tab` with zero room codes.
 
 ---
 ## 2. Printed & Laminated QR Codes (**28 Unique QRs**)
 
 ### A. Shop Desk QR *(Print 2× Copies)*
-| Slot | QR Code ID | Scanned URL & Redirection Target | Fallback |
-| :--- | :--- | :--- | :--- |
-| **Shop Desk** | `SHOP-DESK-MAIN` | `https://<your-app-domain>/qr/SHOP-DESK-MAIN` → Checks team into `/admin -> Shop Tab` Live Queue | Manual 3-letter team search in `/admin` |
+| # | Campus Location | QR Code ID | Location UUID (QR Payload) | Redirection Target | Fallback |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **21** | **Main Hall / Registration & Shop Counter** | `SHOP-DESK-MAIN` | `bc83eb3b-ecdf-4a9c-a065-fd445144cc3b` | `POST /api/shop/checkin` → Checks team into `/admin -> Shop Tab` Live Queue | Manual 3-letter team search in `/admin` |
 
-### B. Campus Quest QRs (**27 Slots: `College QR #1` – `College QR #27`**)
-> **Fill-In Tip:** Write your actual college landmark next to each `College QR #N` slot in your organizer sheet. Never print the Fallback PIN on the physical poster—keep PINs strictly inside `/admin`.
+### B. Campus Quest QRs (**27 Slots**)
+> **Print Tip:** Never print the Fallback PIN on the physical poster—keep PINs strictly inside `/admin` and on the Guild Reception backup sheet.
 
-| Placeholder Slot | QR Code ID | Quest | Scanned URL & Exact Redirection / Unlock Behavior | Organizer Fallback PIN |
-| :--- | :--- | :--- | :--- | :--- |
-| **College QR #1** | `QR-D02` | Q-D02 — Follow the White Rabbit | `https://<your-app-domain>/qr/QR-D02` → POST `/api/qr/scan` (`codeId=QR-D02`) -> Unlocks in-app stage data: Simulation HTML Source in Arcane Inspector | `RABBIT-02` |
-| **College QR #2** | `QR-D04` | Q-D04 — The Marauder's Header | `https://<your-app-domain>/qr/QR-D04` → POST `/api/qr/scan` (`codeId=QR-D04`) -> Unlocks in-app stage data: Live 403 Response & Hidden HTTP Headers | `MOONY-04` |
-| **College QR #3** | `QR-D13` | Q-D13 — Hextech Vault Cookie | `https://<your-app-domain>/qr/QR-D13` → POST `/api/qr/scan` (`codeId=QR-D13`) -> Unlocks in-app stage data: hex_charge Cookie in Storage | `JINX-13` |
-| **College QR #4** | `QR-D20` | Q-D20 — Zanpakuto Channel | `https://<your-app-domain>/qr/QR-D20` → POST `/api/qr/scan` (`codeId=QR-D20`) -> Unlocks in-app stage data: Static-Covered Zanpakuto RGB Image | `BLEACH-20` |
-| **College QR #5** | `QR-D26` | Q-D26 — The Rookie's First Commit | `https://<your-app-domain>/qr/QR-D26` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/rookie-commit-d26` | `MILES-26` |
-| **College QR #6** | `QR-D28` | Q-D28 — Journal 3's Unknown Shift | `https://<your-app-domain>/qr/QR-D28` → POST `/api/qr/scan` (`codeId=QR-D28`) -> Unlocks in-app stage data: Ciphertext: `XJDEPCJ` | `DIPPER-28` |
-| **College QR #7** | `QR-C01` | Q-C01 — The Divergence Meter | `https://<your-app-domain>/qr/QR-C01` → POST `/api/qr/scan` (`codeId=QR-C01`) -> Unlocks in-app stage data: worldline_seed Cookie in Storage | `SG-01` |
-| **College QR #8** | `QR-C07` | Q-C07 — Earth-1610 Collider Glitch | `https://<your-app-domain>/qr/QR-C07` → POST `/api/qr/scan` (`codeId=QR-C07`) -> Unlocks in-app stage data: Dual-Channel RGB Blueprint Image | `SPIDER-07` |
-| **College QR #9** | `QR-C10` | Q-C10 — Aincrad Floor 75 Header | `https://<your-app-domain>/qr/QR-C10` → POST `/api/qr/scan` (`codeId=QR-C10`) -> Unlocks in-app stage data: X-Aincrad-Key HTTP Header | `SAO-10` |
-| **College QR #10** | `QR-C14` | Q-C14 — Vought Header Gate | `https://<your-app-domain>/qr/QR-C14` → POST `/api/qr/scan` (`codeId=QR-C14`) -> Unlocks in-app stage data: /vought-files API Console Endpoint | `VOUGHT-14` |
-| **College QR #11** | `QR-C25` | Q-C25 — The Pull Request Trap | `https://<your-app-domain>/qr/QR-C25` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/spider-society-logs` | `MIGUEL-25` |
-| **College QR #12** | `QR-C26` | Q-C26 — The Chunin CyberChef Recipe | `https://<your-app-domain>/qr/QR-C26` → POST `/api/qr/scan` (`codeId=QR-C26`) -> Unlocks in-app stage data: Hex Payload: `616e746172666e65` | `SHIKA-26` |
-| **College QR #13** | `QR-C27` | Q-C27 — Bill's French Cipher Box | `https://<your-app-domain>/qr/QR-C27` → POST `/api/qr/scan` (`codeId=QR-C27`) -> Unlocks in-app stage data: Ciphertext: `QWCEBT` | `BILL-27` |
-| **College QR #14** | `QR-B02` | Q-B02 — The Royal Mint Firewall | `https://<your-app-domain>/qr/QR-B02` → POST `/api/qr/scan` (`codeId=QR-B02`) -> Unlocks in-app stage data: Royal Mint Firewall Rules & API Endpoint | `DALI-02` |
-| **College QR #15** | `QR-B06` | Q-B06 — The TARDIS Redirect Paradox | `https://<your-app-domain>/qr/QR-B06` → POST `/api/qr/scan` (`codeId=QR-B06`) -> Unlocks in-app stage data: 302 Redirect Chain in Arcane Inspector | `TARDIS-06` |
-| **College QR #16** | `QR-B18` | Q-B18 — Fight Club's First Rule | `https://<your-app-domain>/qr/QR-B18` → POST `/api/qr/scan` (`codeId=QR-B18`) -> Unlocks in-app stage data: Paper Street API Console Sandbox | `SOAP-18` |
-| **College QR #17** | `QR-B22` | Q-B22 — TVA Multiverse Merge | `https://<your-app-domain>/qr/QR-B22` → POST `/api/qr/scan` (`codeId=QR-B22`) -> Unlocks in-app stage data: Sacred Timeline Git Commit DAG | `TVA-22` |
-| **College QR #18** | `QR-B23` | Q-B23 — The Reverted Commit | `https://<your-app-domain>/qr/QR-B23` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/phonewave-lab-mess` | `DARU-23` |
-| **College QR #19** | `QR-B26` | Q-B26 — Lumon Live Regex Hunt | `https://<your-app-domain>/qr/QR-B26` → POST `/api/qr/scan` (`codeId=QR-B26`) -> Unlocks in-app stage data: 6-line Lumon log block | `LUMON-26` |
-| **College QR #20** | `QR-A01` | Q-A01 — The 5/9 Hack | `https://<your-app-domain>/qr/QR-A01` → POST `/api/qr/scan` (`codeId=QR-A01`) -> Unlocks in-app stage data: 3 Out-of-Order Packets & JWT Cookies | `FSOC-01` |
-| **College QR #21** | `QR-A05` | Q-A05 — The Enies Lobby Handcuff Key | `https://<your-app-domain>/qr/QR-A05` → POST `/api/qr/scan` (`codeId=QR-A05`) -> Unlocks in-app stage data: EXIF Handcuff Key Table | `ROBIN-05` |
-| **College QR #22** | `QR-A09` | Q-A09 — The Recon Photo of Hut 6 | `https://<your-app-domain>/qr/QR-A09` → POST `/api/qr/scan` (`codeId=QR-A09`) -> Unlocks in-app stage data: Dual-Channel RAF Recon Photo | `HUT6-09` |
-| **College QR #23** | `QR-A10` | Q-A10 — The MIT Paper of 1977 | `https://<your-app-domain>/qr/QR-A10` → POST `/api/qr/scan` (`codeId=QR-A10`) -> Unlocks in-app stage data: Intercepted /rsa-1977 Packet | `RSA-77` |
-| **College QR #24** | `QR-A17` | Q-A17 — The Phantom Branch & Hidden Bug | `https://<your-app-domain>/qr/QR-A17` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/ecorp-billing-mess` | `ECORP-17` |
-| **College QR #25** | `QR-A18` | Q-A18 — The Wikipedia-to-Chef Trail | `https://<your-app-domain>/qr/QR-A18` → POST `/api/qr/scan` (`codeId=QR-A18`) -> Unlocks in-app stage data: Payload: `bmBpeG9kYGl1` | `TURING-18` |
-| **College QR #26** | `QR-A19` | Q-A19 — The Map & The Missing Key | `https://<your-app-domain>/qr/QR-A19` → Opens App Payload -> Unlisted YouTube Broadcast (`https://youtu.be/22Q1dVoHiPU`) | `MAP-404` |
-| **College QR #27** | `QR-S02` | Q-S02 (L1) — Operation 404: Break the Fourth Wall | `https://<your-app-domain>/qr/QR-S02` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/operation-404-mess` | `FOUR04-02` |
+| # | Campus Location | Location UUID (QR Payload) | QR Code ID | Quest | Exact Redirection / Unlock Behavior | Organizer Fallback PIN |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **16** | **Main Academic Noticeboard / Lobby Screen** | `bef1c9a9-98c4-425d-9937-ae9055444667` | `QR-D02` | Q-D02 — Follow the White Rabbit | POST `/api/qr/scan` → Unlocks in-app stage data: Simulation HTML Source in Arcane Inspector | `RABBIT-02` |
+| **13** | **Library Main Entrance** | `1ed564f1-1747-4586-bacd-a88dfc1e1ff4` | `QR-D04` | Q-D04 — The Marauder's Header | POST `/api/qr/scan` → Unlocks in-app stage data: Live 403 Response & Hidden HTTP Headers | `MOONY-04` |
+| **25** | **Robotics Lab** | `0ab721b0-c869-480b-b8d6-f93237c81b70` | `QR-D13` | Q-D13 — Hextech Vault Cookie | POST `/api/qr/scan` → Unlocks in-app stage data: `hex_charge` Cookie in Storage | `JINX-13` |
+| **17** | **Seminar Hall Back Gate** | `33206762-e480-417d-93e0-1fc9ed568b12` | `QR-D20` | Q-D20 — Zanpakuto Channel | POST `/api/qr/scan` → Unlocks in-app stage data: Static-Covered Zanpakuto RGB Image | `BLEACH-20` |
+| **12** | **Ground Floor Student Club Noticeboard** | `5393da39-c795-4d72-83ef-90fa3ff315ce` | `QR-D26` | Q-D26 — The Rookie's First Commit | Redirects/Opens App Payload → External URL: `https://github.com/ankitsingh794/rookie-commit-d26` | `MILES-26` |
+| **8** | **Biryani Canteen** | `9c908776-7ab5-445c-bc38-196e8155fdfd` | `QR-D28` | Q-D28 — Journal 3's Unknown Shift | POST `/api/qr/scan` → Unlocks in-app stage data: Ciphertext: `XJDEPCJ` | `DIPPER-28` |
+| **11** | **3rd Floor EEE Lab near 311** | `236b3ac8-c685-4f87-9eab-cf7224591603` | `QR-C01` | Q-C01 — The Divergence Meter | POST `/api/qr/scan` → Unlocks in-app stage data: `worldline_seed` Cookie in Storage | `SG-01` |
+| **23** | **Physics Lab** | `ebc670d5-18d2-4c58-8204-0b4dcf71754a` | `QR-C07` | Q-C07 — Earth-1610 Collider Glitch | POST `/api/qr/scan` → Unlocks in-app stage data: Dual-Channel RGB Blueprint Image | `SPIDER-07` |
+| **28** | **Swimming Pool** | `eefb3462-332c-4340-9558-e0c3a3f87227` | `QR-C10` | Q-C10 — Aincrad Floor 75 Header | POST `/api/qr/scan` → Unlocks in-app stage data: `X-Aincrad-Key` HTTP Header | `SAO-10` |
+| **2** | **Main Lobby Counter** | `08f68f1c-45e6-44d7-88fa-da7ede208c97` | `QR-C14` | Q-C14 — Vought Header Gate | POST `/api/qr/scan` → Unlocks in-app stage data: `/vought-files` API Console Endpoint | `VOUGHT-14` |
+| **15** | **Library Upper Floor / Mezzanine Pillar** | `33c2fdce-7b2b-4821-ac3b-00822fbdd5a5` | `QR-C25` | Q-C25 — The Pull Request Trap | Redirects/Opens App Payload → External URL: `https://github.com/ankitsingh794/spider-society-logs` | `MIGUEL-25` |
+| **19** | **School Building** | `c4a689c2-037e-438b-a360-5d17b3b400a7` | `QR-C26` | Q-C26 — The Chunin CyberChef Recipe | POST `/api/qr/scan` → Unlocks in-app stage data: Hex Payload: `616e746172666e65` | `SHIKA-26` |
+| **14** | **Stationary Shop near 6th Gate** | `8dd14984-b4c1-4d1a-8f9d-b5d3ed282a6c` | `QR-C27` | Q-C27 — Bill's French Cipher Box | POST `/api/qr/scan` → Unlocks in-app stage data: Ciphertext: `QWCEBT` | `BILL-27` |
+| **7** | **Techno Main Print Shop** | `2ae3adb4-fe11-4864-bd4e-b33416347da4` | `QR-B02` | Q-B02 — The Royal Mint Firewall | POST `/api/qr/scan` → Unlocks in-app stage data: Royal Mint Firewall Rules & API Endpoint | `DALI-02` |
+| **6** | **4th Floor, 3rd Lift** | `dc30e4c2-c45b-475c-90da-4c648792a6a9` | `QR-B06` | Q-B06 — The TARDIS Redirect Paradox | POST `/api/qr/scan` → Unlocks in-app stage data: 302 Redirect Chain in Arcane Inspector | `TARDIS-06` |
+| **5** | **ECE Lab, 3rd Floor (near Lift 1)** | `e9493262-1093-49ee-91db-c519e20da584` | `QR-B18` | Q-B18 — Fight Club's First Rule | POST `/api/qr/scan` → Unlocks in-app stage data: Paper Street API Console Sandbox | `SOAP-18` |
+| **9** | **Server Room near LAB 10, 5th Floor** | `09ee664b-9168-405e-9636-8fdaa3b92da7` | `QR-B22` | Q-B22 — TVA Multiverse Merge | POST `/api/qr/scan` → Unlocks in-app stage data: Sacred Timeline Git Commit DAG | `TVA-22` |
+| **26** | **Language Lab, School Building** | `63b68ec8-5947-4dac-ab7b-895580435820` | `QR-B23` | Q-B23 — The Reverted Commit | Redirects/Opens App Payload → External URL: `https://github.com/ankitsingh794/phonewave-lab-mess` | `DARU-23` |
+| **3** | **PNB Outside near Gate** | `5a090d1b-2c56-4d1f-ae86-a3c7fb2204aa` | `QR-B26` | Q-B26 — Lumon Live Regex Hunt | POST `/api/qr/scan` → Unlocks in-app stage data: 6-line Lumon log block | `LUMON-26` |
+| **27** | **Common Room** | `6c53d389-22b4-477a-942c-c2c765e0a018` | `QR-A01` | Q-A01 — The 5/9 Hack | POST `/api/qr/scan` → Unlocks in-app stage data: 3 Out-of-Order Packets & JWT Cookies | `FSOC-01` |
+| **20** | **5th Floor Staircase** | `57f5f3f6-89d0-4c26-9906-2491b42fb950` | `QR-A05` | Q-A05 — The Enies Lobby Handcuff Key | POST `/api/qr/scan` → Unlocks in-app stage data: EXIF Handcuff Key Table | `ROBIN-05` |
+| **24** | **5th Floor near 3rd Lift** | `e35e9439-0575-4a9e-b7cd-bb380c01fe75` | `QR-A09` | Q-A09 — The Recon Photo of Hut 6 | POST `/api/qr/scan` → Unlocks in-app stage data: Dual-Channel RAF Recon Photo | `HUT6-09` |
+| **10** | **5th Floor Noticeboard near AIML HOD Room** | `a930a6ef-8688-4220-800c-e23af4d25783` | `QR-A10` | Q-A10 — The MIT Paper of 1977 | POST `/api/qr/scan` → Unlocks in-app stage data: Intercepted `/rsa-1977` Packet | `RSA-77` |
+| **1** | **Prompt Vending Machine near Seminar Hall** | `894c27ac-0c2b-4b37-a052-29aa00c91b12` | `QR-A17` | Q-A17 — The Phantom Branch & Hidden Bug | Redirects/Opens App Payload → External URL: `https://github.com/ankitsingh794/ecorp-billing-mess` | `ECORP-17` |
+| **4** | **Techno Main Seminar Hall** | `7cefbdbc-20a4-4349-bd58-e549731bd1a5` | `QR-A18` | Q-A18 — The Wikipedia-to-Chef Trail | POST `/api/qr/scan` → Unlocks in-app stage data: Payload: `bmBpeG9kYGl1` | `TURING-18` |
+| **18** | **Digital TV Kiosk near Lobby** | `e30ebf87-99db-420d-8f2b-ace8f3952901` | `QR-A19` | Q-A19 — The Map & The Missing Key | Opens App Payload → Unlisted YouTube Broadcast (`https://youtu.be/22Q1dVoHiPU`) | `MAP-404` |
+| **22** | **4th Floor near 3rd Lift (Wall with Designs)** | `1beb4f77-23db-40b9-867e-d00952bd71fd` | `QR-S02` | Q-S02 (L1) — Operation 404: Break the Fourth Wall | Redirects/Opens App Payload → External URL: `https://github.com/ankitsingh794/operation-404-mess` | `FOUR04-02` |
 
 ---
 ## 3. Public Messy GitHub Repositories (**6 Repos Built Locally Under `repos/`**)
