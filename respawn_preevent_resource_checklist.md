@@ -48,7 +48,7 @@ All printed QR posters encode a clean URL under your own event domain (`https://
 | **College QR #23** | `QR-A10` | Q-A10 — The MIT Paper of 1977 | `https://<your-app-domain>/qr/QR-A10` → POST `/api/qr/scan` (`codeId=QR-A10`) -> Unlocks in-app stage data: Intercepted /rsa-1977 Packet | `RSA-77` |
 | **College QR #24** | `QR-A17` | Q-A17 — The Phantom Branch & Hidden Bug | `https://<your-app-domain>/qr/QR-A17` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/ecorp-billing-mess` | `ECORP-17` |
 | **College QR #25** | `QR-A18` | Q-A18 — The Wikipedia-to-Chef Trail | `https://<your-app-domain>/qr/QR-A18` → POST `/api/qr/scan` (`codeId=QR-A18`) -> Unlocks in-app stage data: Payload: `bmBpeG9kYGl1` | `TURING-18` |
-| **College QR #26** | `QR-A19` | Q-A19 — The Map & The Missing Key | `https://<your-app-domain>/qr/QR-A19` → Opens App Payload -> Unlisted YouTube Broadcast (`youtu.be/<your-video-id>`) | `MAP-404` |
+| **College QR #26** | `QR-A19` | Q-A19 — The Map & The Missing Key | `https://<your-app-domain>/qr/QR-A19` → Opens App Payload -> Unlisted YouTube Broadcast (`https://youtu.be/22Q1dVoHiPU`) | `MAP-404` |
 | **College QR #27** | `QR-S02` | Q-S02 (L1) — Operation 404: Break the Fourth Wall | `https://<your-app-domain>/qr/QR-S02` → Redirects/Opens App Payload -> External URL: `https://github.com/ankitsingh794/operation-404-mess` | `FOUR04-02` |
 
 ---
@@ -145,7 +145,7 @@ Every external public website linked across the **114 quests**, which quest(s) u
 | **`https://regex101.com/`** | **Q-B26** | Regex: `` `dept=MDR \&#124; code=(lumon_\d{2}) \&#124; status=OK` `` + 6-line Lumon log block *(from `QR-B26`)* | Set flavor to **PCRE2/ECMAScript**, enable **`g` (global)** flag, paste regex + 6-line test string → take `<3rd_match>_<total_matches>`. | `lumon_08_4` |
 | **`https://en.wikipedia.org/wiki/Alan_Turing`** | **Q-A18** | Search / open Alan Turing article | Look up **Alan Turing's birth year (`1912`)** in the infobox → take last 2 digits (`12`) as the CyberChef XOR Decimal key. | `1912` → `12` |
 | **`https://www.online-python.com/`** | **Q-A19** | Raw `trace_17.py` *(from `github.com/ankitsingh794/map-404/2019/logs/backup_04`)* | Paste `trace_17.py`, patch `SHIFT = ???` → `SHIFT = 19` (from YouTube 0:08 flash), click **Run**, enter `7391` on stdin, lowercase output. | `chrono_404` |
-| **`https://youtu.be/<your-video-id>`** *(Unlisted YouTube)* | **Q-A19** | Scanned via `QR-A19` | Watch **0:08–0:09** top-third flash (`map-404`, `SHIFT = 19`), enable **CC** (`/2019/logs/backup_04`, prime file), scroll bottom of **Description** (`ACCESS_KEY = 7391`). | `map-404` + `SHIFT = 19` + `7391` |
+| **`https://youtu.be/22Q1dVoHiPU`** *(Unlisted YouTube)* | **Q-A19** | Scanned via `QR-A19` | Watch **0:08–0:09** top-third flash (`map-404`, `SHIFT = 19`), enable **CC** (`/2019/logs/backup_04`, prime file), scroll bottom of **Description** (`ACCESS_KEY = 7391`). | `map-404` + `SHIFT = 19` + `7391` |
 | **`https://github.com/ankitsingh794/...`** *(6 Public Repos)* | **Q-D26, Q-C25, Q-B23, Q-A17, Q-A19, Q-S02** | Linked via `QR-D26`, `QR-C25`, `QR-B23`, `QR-A17`, `QR-A19`, `QR-S02` | Inspect commit history (`Q-D26`, `Q-B23`, `Q-S02`), Closed PR #1 (`Q-C25`), Closed Issue #2 + `v0.9-legacy` (`Q-A17`), Issue #3 + `construct.log` (`Q-S02`), or Copy Raw `trace_17.py` (`Q-A19`). | `prowler`, `canon_42`, `el_psy_74`, `3fsociety`, `chrono_404`, `zion_09` |
 
 ---
